@@ -1,0 +1,22 @@
+{
+  "name": "resume-analyzer-api",
+  "version": "0.1.0",
+  "description": "Azure Functions app for the AI Resume Analyzer",
+  "main": "dist/index.js",
+  "scripts": {
+    "build": "tsc",
+    "start": "func start",
+    "watch": "tsc -w",
+    "prepare": "npm run build"
+  },
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "@azure/functions": "^4.0.0",
+    "mssql": "^10.0.0",
+    "uuid": "^9.0.0"
+  },
+  "devDependencies": {
+    "typescript": "^5.3.3"
+  }
+}

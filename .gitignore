@@ -1,0 +1,19 @@
+# Global ignores
+node_modules
+dist
+build
+coverage
+
+# Environment and secrets
+.env
+**/.env
+**/.env.*
+api/local.settings.json
+
+# VS Code
+.vscode
+
+# OS generated
+.DS_Store
+Thumbs.db
+*.log
